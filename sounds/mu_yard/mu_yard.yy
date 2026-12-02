@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"mu_yard",
+  "audioGroupId":{
+    "name":"ag_music",
+    "path":"audiogroups/ag_music",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":1,
+  "conversionMode":0,
+  "duration":187.78801,
+  "name":"mu_yard",
+  "parent":{
+    "name":"Levels",
+    "path":"folders/Sounds/Music/Levels.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"mu_yard.ogg",
+  "type":0,
+  "volume":1.0,
+}

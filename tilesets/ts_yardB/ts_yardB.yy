@@ -1,0 +1,38 @@
+{
+  "$GMTileSet":"v1",
+  "%Name":"ts_yardB",
+  "autoTileSets":[],
+  "macroPageTiles":{
+    "SerialiseHeight":0,
+    "SerialiseWidth":0,
+    "TileSerialiseData":[],
+  },
+  "name":"ts_yardB",
+  "out_columns":40,
+  "out_tilehborder":2,
+  "out_tilevborder":2,
+  "parent":{
+    "name":"1 Way Backyard (Mangrove)",
+    "path":"folders/Tilesets/Levels/1 Way Backyard (Mangrove).yy",
+  },
+  "resourceType":"GMTileSet",
+  "resourceVersion":"2.0",
+  "spriteId":{
+    "name":"tilespr_yardB",
+    "path":"sprites/tilespr_yardB/tilespr_yardB.yy",
+  },
+  "spriteNoExport":false,
+  "textureGroupId":{
+    "name":"texturegroup_game",
+    "path":"texturegroups/texturegroup_game",
+  },
+  "tileAnimationFrames":[],
+  "tileAnimationSpeed":15.00015,
+  "tileHeight":32,
+  "tilehsep":0,
+  "tilevsep":0,
+  "tileWidth":32,
+  "tilexoff":0,
+  "tileyoff":0,
+  "tile_count":1568,
+}

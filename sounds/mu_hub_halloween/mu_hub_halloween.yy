@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"mu_hub_halloween",
+  "audioGroupId":{
+    "name":"ag_music",
+    "path":"audiogroups/ag_music",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":1,
+  "conversionMode":0,
+  "duration":76.8,
+  "name":"mu_hub_halloween",
+  "parent":{
+    "name":"Music",
+    "path":"folders/Sounds/Music.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"mu_hub_halloween.wav",
+  "type":0,
+  "volume":1.0,
+}

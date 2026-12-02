@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"mu_skateniclap1",
+  "audioGroupId":{
+    "name":"ag_music",
+    "path":"audiogroups/ag_music",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":1,
+  "conversionMode":0,
+  "duration":138.65627,
+  "name":"mu_skateniclap1",
+  "parent":{
+    "name":"Characters",
+    "path":"folders/Sounds/Music/Escape/Characters.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"mu_skateniclap1.ogg",
+  "type":0,
+  "volume":1.0,
+}

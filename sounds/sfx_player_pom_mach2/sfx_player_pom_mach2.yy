@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"sfx_player_pom_mach2",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":1.1908844,
+  "name":"sfx_player_pom_mach2",
+  "parent":{
+    "name":"baconPrecrashout",
+    "path":"folders/Sounds/SFX/Charactes/baconPrecrashout.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_player_pom_mach2.wav",
+  "type":0,
+  "volume":0.65,
+}

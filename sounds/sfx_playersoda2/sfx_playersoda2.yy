@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"sfx_playersoda2",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":1.0178685,
+  "name":"sfx_playersoda2",
+  "parent":{
+    "name":"SFX",
+    "path":"folders/Sounds/SFX.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_playersoda2.wav",
+  "type":0,
+  "volume":1.0,
+}

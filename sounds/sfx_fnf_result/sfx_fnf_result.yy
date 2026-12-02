@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"sfx_fnf_result",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":1,
+  "conversionMode":0,
+  "duration":3.9853516,
+  "name":"sfx_fnf_result",
+  "parent":{
+    "name":"Audio",
+    "path":"folders/!MISC/Bacon Engine (FNF)/Audio.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_fnf_result.ogg",
+  "type":0,
+  "volume":1.0,
+}

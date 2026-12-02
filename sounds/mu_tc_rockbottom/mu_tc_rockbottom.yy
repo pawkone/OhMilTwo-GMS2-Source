@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"mu_tc_rockbottom",
+  "audioGroupId":{
+    "name":"ag_music",
+    "path":"audiogroups/ag_music",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":1,
+  "conversionMode":0,
+  "duration":4.545306,
+  "name":"mu_tc_rockbottom",
+  "parent":{
+    "name":"Titlecards",
+    "path":"folders/Sounds/Music/Titlecards.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"mu_tc_rockbottom.wav",
+  "type":0,
+  "volume":1.0,
+}

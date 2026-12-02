@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"sfx_fnf_countdown2",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":1,
+  "conversionMode":0,
+  "duration":0.54911566,
+  "name":"sfx_fnf_countdown2",
+  "parent":{
+    "name":"Audio",
+    "path":"folders/!MISC/Bacon Engine (FNF)/Audio.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_fnf_countdown2.wav",
+  "type":0,
+  "volume":1.0,
+}

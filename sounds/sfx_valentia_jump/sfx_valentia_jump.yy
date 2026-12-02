@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"sfx_valentia_jump",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":1,
+  "conversionMode":0,
+  "duration":0.49632654,
+  "name":"sfx_valentia_jump",
+  "parent":{
+    "name":"valentia",
+    "path":"folders/Sounds/SFX/valentia.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_valentia_jump.mp3",
+  "type":0,
+  "volume":1.0,
+}

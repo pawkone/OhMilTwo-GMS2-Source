@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"mu_yay",
+  "audioGroupId":{
+    "name":"ag_music",
+    "path":"audiogroups/ag_music",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":1,
+  "conversionMode":0,
+  "duration":20.662857,
+  "name":"mu_yay",
+  "parent":{
+    "name":"joke hahahahhaahaah",
+    "path":"folders/Sounds/joke hahahahhaahaah.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":11025,
+  "soundFile":"mu_yay.mp3",
+  "type":0,
+  "volume":0.5,
+}

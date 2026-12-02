@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"mu_sodalap2",
+  "audioGroupId":{
+    "name":"ag_music",
+    "path":"audiogroups/ag_music",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":1,
+  "conversionMode":0,
+  "duration":195.08244,
+  "name":"mu_sodalap2",
+  "parent":{
+    "name":"Characters",
+    "path":"folders/Sounds/Music/Escape/Characters.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"mu_sodalap2.mp3",
+  "type":0,
+  "volume":1.0,
+}

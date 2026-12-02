@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_hudWSB",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_hudWSB",
+  "parent":{
+    "name":"WSB",
+    "path":"folders/Scripts/hudstuff/WSB.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

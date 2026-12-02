@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"sfx_playerT_hurt5",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":6.0898867,
+  "name":"sfx_playerT_hurt5",
+  "parent":{
+    "name":"milton",
+    "path":"folders/Sounds/SFX/Charactes/milton.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_playerT_hurt5.wav",
+  "type":0,
+  "volume":1.0,
+}

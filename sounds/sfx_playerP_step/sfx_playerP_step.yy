@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"sfx_playerP_step",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":0.85424036,
+  "name":"sfx_playerP_step",
+  "parent":{
+    "name":"pepperni",
+    "path":"folders/Sounds/SFX/Charactes/pepperni.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_playerP_step.ogg",
+  "type":0,
+  "volume":1.0,
+}

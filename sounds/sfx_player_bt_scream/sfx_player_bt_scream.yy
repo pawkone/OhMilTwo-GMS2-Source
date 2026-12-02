@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"sfx_player_bt_scream",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":3.8922448,
+  "name":"sfx_player_bt_scream",
+  "parent":{
+    "name":"baconTwisted",
+    "path":"folders/Sounds/SFX/Charactes/baconTwisted.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_player_bt_scream.wav",
+  "type":0,
+  "volume":0.67,
+}

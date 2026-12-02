@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"sfx_playerP_jump",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":0.42566893,
+  "name":"sfx_playerP_jump",
+  "parent":{
+    "name":"pepperni",
+    "path":"folders/Sounds/SFX/Charactes/pepperni.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_playerP_jump.ogg",
+  "type":0,
+  "volume":1.0,
+}

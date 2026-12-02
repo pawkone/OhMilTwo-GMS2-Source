@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"sfx_player_pom_machturn",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":2.9760544,
+  "name":"sfx_player_pom_machturn",
+  "parent":{
+    "name":"baconPrecrashout",
+    "path":"folders/Sounds/SFX/Charactes/baconPrecrashout.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_player_pom_machturn.wav",
+  "type":0,
+  "volume":0.65,
+}

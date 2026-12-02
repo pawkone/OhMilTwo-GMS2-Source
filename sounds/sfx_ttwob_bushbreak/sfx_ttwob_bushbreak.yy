@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"sfx_ttwob_bushbreak",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":1,
+  "conversionMode":0,
+  "duration":0.8241723,
+  "name":"sfx_ttwob_bushbreak",
+  "parent":{
+    "name":"Sounds",
+    "path":"folders/!MISC/Ports/TTWOB/Sounds.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_ttwob_bushbreak.wav",
+  "type":0,
+  "volume":1.0,
+}

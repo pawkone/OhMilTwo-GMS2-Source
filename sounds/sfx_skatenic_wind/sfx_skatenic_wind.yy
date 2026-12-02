@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"sfx_skatenic_wind",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":3.0573242,
+  "name":"sfx_skatenic_wind",
+  "parent":{
+    "name":"skatenic",
+    "path":"folders/Sounds/SFX/Charactes/skatenic.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_skatenic_wind.ogg",
+  "type":0,
+  "volume":0.5,
+}

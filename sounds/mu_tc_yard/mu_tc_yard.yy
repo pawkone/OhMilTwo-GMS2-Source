@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"mu_tc_yard",
+  "audioGroupId":{
+    "name":"ag_music",
+    "path":"audiogroups/ag_music",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":1,
+  "conversionMode":0,
+  "duration":4.698889,
+  "name":"mu_tc_yard",
+  "parent":{
+    "name":"Titlecards",
+    "path":"folders/Sounds/Music/Titlecards.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"mu_tc_yard.ogg",
+  "type":0,
+  "volume":1.0,
+}

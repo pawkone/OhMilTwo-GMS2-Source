@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"sfx_ttwob_logfall",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":1,
+  "conversionMode":0,
+  "duration":3.9706123,
+  "name":"sfx_ttwob_logfall",
+  "parent":{
+    "name":"Sounds",
+    "path":"folders/!MISC/Ports/TTWOB/Sounds.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_ttwob_logfall.wav",
+  "type":0,
+  "volume":1.0,
+}

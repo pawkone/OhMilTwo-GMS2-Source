@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_fmod",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_fmod",
+  "parent":{
+    "name":"GMEXT-FMOD",
+    "path":"folders/Extensions/GMEXT-FMOD.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

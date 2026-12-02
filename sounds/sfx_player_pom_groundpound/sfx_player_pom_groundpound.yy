@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"sfx_player_pom_groundpound",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":1.7098639,
+  "name":"sfx_player_pom_groundpound",
+  "parent":{
+    "name":"baconPrecrashout",
+    "path":"folders/Sounds/SFX/Charactes/baconPrecrashout.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_player_pom_groundpound.wav",
+  "type":0,
+  "volume":0.65,
+}

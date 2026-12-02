@@ -1,0 +1,80 @@
+function scr_player_machturn()
+{
+    image_speed = 0.35;
+    hsp = movespeed * xscale;
+    var move = pky_right + pky_left;
+    movespeed = approach(movespeed, 0, 0.4);
+    buffers.dashcloud--;
+    if (buffers.dashcloud <= 0 && grounded)
+    {
+        buffers.dashcloud = 12;
+        create_particleStatic(spr_dashcloud1, x, y, xscale, 1);
+    }
+    
+	buffers.afterimageBlur--
+    if (buffers.afterimageBlur <= 0)
+    {
+        buffers.afterimageBlur = 3;
+        create_blur_effect(sprite_index, image_index, x, y, xscale);
+    }
+    
+    if (animation_end() && sprite_index == sprites.mach2turn)
+    {
+        sprite_index = sprites.mach2turnfall;
+        squashX = 1.3;
+        squashY = 0.8;
+        
+        if (!grounded)
+            plrsnds_play(sfx.voice_gasp, x, y);
+    }
+    
+    if (animation_end() && sprite_index == sprites.mach3turn)
+    {
+        sprite_index = sprites.mach3turnfall;
+        squashX = 1.3;
+        squashY = 0.8;
+        
+        if (!grounded)
+            plrsnds_play(sfx.voice_gasp, x, y);
+    }
+    
+    if (grounded && animation_end()) || (grounded && character == chars.bacon_twist && hsp == 0)
+    {
+        if (sprite_index == sprites.mach2turn)
+        {
+            xscale *= -1;
+            movespeed = 8;
+            state = scr_player_mach2;
+            sprite_index = sprites.mach2;
+            image_index = 0;
+        }
+        else if (sprite_index == sprites.mach3turn)
+        {
+            xscale *= -1;
+            movespeed = 12;
+            state = scr_player_mach3;
+            sprite_index = sprites.mach3;
+            image_index = 0;
+        }
+    }
+    
+    if (grounded)
+    {
+        if (sprite_index == sprites.mach2turnfall)
+        {
+            xscale *= -1;
+            movespeed = 8;
+            state = scr_player_mach2;
+            sprite_index = sprites.mach2;
+            image_index = 0;
+        }
+        else if (sprite_index == sprites.mach3turnfall)
+        {
+            xscale *= -1;
+            movespeed = 12;
+            state = scr_player_mach3;
+            sprite_index = sprites.mach3;
+            image_index = 0;
+        }
+    }
+}

@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"sfx_player_br_step",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":0.57492065,
+  "name":"sfx_player_br_step",
+  "parent":{
+    "name":"baconRedem",
+    "path":"folders/Sounds/SFX/Charactes/baconRedem.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_player_br_step.wav",
+  "type":0,
+  "volume":1.0,
+}

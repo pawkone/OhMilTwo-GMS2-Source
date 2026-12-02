@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"sfx_player_bd_mach1",
+  "audioGroupId":{
+    "name":"ag_sound",
+    "path":"audiogroups/ag_sound",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":2.5806122,
+  "name":"sfx_player_bd_mach1",
+  "parent":{
+    "name":"baconDream",
+    "path":"folders/Sounds/SFX/Charactes/baconDream.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sfx_player_bd_mach1.wav",
+  "type":0,
+  "volume":1.0,
+}

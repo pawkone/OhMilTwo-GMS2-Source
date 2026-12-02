@@ -1,0 +1,11 @@
+scale = 1;
+fade = false;
+depth = obj_handlerGameUI.depth - 5;
+alarm[0] = 120;
+lostcombo = false;
+very = false;
+combo = 0;
+frame = combo;
+maxframe = frame + 1;
+image_speed = 0;
+points = 0;
