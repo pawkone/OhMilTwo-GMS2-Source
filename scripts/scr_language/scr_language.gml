@@ -7,6 +7,7 @@ function lang_change(_lang = -1)
 	if is_string(_lang)
 		global.language = _lang
 	var _p = $"data/lang/{global.language}"
+	text_clear() //adding clear cache of text cuz come on, you should know
 	lang_load_dict(_p)
 	lang_load_sprs(_p)
 	//lang_load_font(_p)
@@ -95,11 +96,5 @@ function lang_load_font(_p)
 	}
 }
 */
-function lang_get_phrase(arg0)
-{
-	return ds_map_exists(global.langMapWord, arg0) ? ds_map_find_value(global.langMapWord, arg0) : arg0
-}
-function lang_get_sprite(arg0)
-{
-	return ds_map_exists(global.langMapArt, arg0) ? ds_map_find_value(global.langMapArt, arg0) : -4
-}
+function lang_get_phrase(arg0){return ds_map_exists(global.langMapWord, arg0) ? ds_map_find_value(global.langMapWord, arg0) : arg0}
+function lang_get_sprite(arg0){return ds_map_exists(global.langMapArt, arg0) ? ds_map_find_value(global.langMapArt, arg0) : -4}

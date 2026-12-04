@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"textUtil",
+  "%Name":"scr_textUtil",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"textUtil",
+  "name":"scr_textUtil",
   "parent":{
     "name":"Literal \"Util\"",
     "path":"folders/Scripts/Literal \"Util\".yy",
