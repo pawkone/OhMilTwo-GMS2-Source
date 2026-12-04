@@ -1,3 +1,5 @@
+drawingcaption = false
+
 var _file = ""
 captions.curtime = 0
 if global.escapeActive && global.escapeLap && fmod_studio_event_instance_get_parameter_by_name(escapeInst, "state").value
@@ -88,6 +90,7 @@ for (var i = array_length(captions.timing)-1; i >= 0; i--)
 			draw_set_alpha(1)
 			draw_set_halign(0)
 			draw_set_valign(0)
+			drawingcaption = true
 		}
 		break
 	}

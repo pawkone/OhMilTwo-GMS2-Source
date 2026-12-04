@@ -11,9 +11,9 @@ hand_y = approach(hand_y, 540, 16)
 if tv_static < 0
 {
 	if file_txt == ""
-		file_txt = string(lang_get_phrase("menunew_select"), file+1, file_select, 2, lang_get_phrase($"menunew_select_hotel{file_select}"))
+		file_txt = string(lang_get_phrase("menunew_select"), file+1, file_select+1, 2, lang_get_phrase($"menunew_select_hotel{file_select}"))
 	file_selectnew += pky_left2 + pky_right2
-	file_selectnew = wrap(file_selectnew, 0, 2)
+	file_selectnew = wrap(file_selectnew, 0, 1)
 	if file_select != file_selectnew
 	{
 		FMODevent_oneshot("event:/Sfx/UI/Oops!/transition")
@@ -24,8 +24,6 @@ if tv_static < 0
 		global.saveFile = game_save_id + $"sandbox{file+1}.xda"
 		obj_player.targetRoom = hotel_start
 		if file_select == 1
-			obj_player.targetRoom = hotel_halloween_start
-		else if file_select == 2
 			obj_player.targetRoom = hotel_2763
 		with obj_player
 		{

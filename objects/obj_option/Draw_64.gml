@@ -5,23 +5,21 @@ for (var i = 0; i < array_length(backgrounds); i++)
 {
 	if backgrounds[i].alpha > 0
 		draw_sprite_tiled_ext(spr_optionsBG, backgrounds[i].index, current_time/(1000/60), wave(-32, 32, 5, 0), 1, 1, c_white, backgrounds[i].alpha);
-    
-    if (backgrounds[i].menu != [optionstype.mainpage])
+    if backgrounds[i].menu != [optionstype.mainpage]
     {
-        var _alpha = 0;
-        
+        var _alpha = 0
         for (var q = 0; q < array_length(backgrounds[i].menu); q++)
         {
-            if (currentmenu == backgrounds[i].menu[q])
-                _alpha = 1;
+            if currentmenu == backgrounds[i].menu[q]
+			{
+                _alpha = 1
+				break
+			}
         }
-        
-        backgrounds[i].alpha = approach(backgrounds[i].alpha, _alpha, 0.1);
+        backgrounds[i].alpha = approach(backgrounds[i].alpha, _alpha, 0.1)
     }
     else
-    {
-        backgrounds[i].alpha = 1;
-    }
+        backgrounds[i].alpha = 1
 }
 
 var m = menus[currentmenu];

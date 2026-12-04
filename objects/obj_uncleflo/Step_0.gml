@@ -1,24 +1,23 @@
-if (global.escapeActive)
+if global.escapeActive
 {
-    text = "[wave]BRO YOU GOTTA LEAVE BRO!";
-    if (place_meeting(x, y, obj_player))
-    {
-        instance_destroy();
-        with (instance_create(x, y, obj_baddiedead))
-        {
-            image_speed = 0;
-            sprite_index = spr_flodead;
-        }
-    }
+	text = "[wave]BRO YOU GOTTA LEAVE BRO!"
+	if place_meeting(x, y, obj_player)
+	{
+		instance_destroy()
+		with instance_create(x, y, obj_baddiedead)
+		{
+			image_speed = 0
+			sprite_index = spr_flodead
+		}
+	}
 }
 
-if (distance_to_object(obj_player) < 16)
+if distance_to_object(obj_player) < 16
 {
-    if (sprite_index != spr_talk)
+    if sprite_index != spr_talk
     {
-        sprite_index = spr_talk;
-        image_index = 0;
-        
+        sprite_index = spr_talk
+        image_index = 0
 		if is_string(snd_voicestr)
 		{
 			if snd_voice < 0
@@ -30,29 +29,22 @@ if (distance_to_object(obj_player) < 16)
 		else if audio_exists(snd_voicestr) && !(audio_exists(snd_voice) && audio_is_playing(snd_voice))
 			snd_voice = scr_soundeffect(snd_voicestr, random_range(0.95,1.05))
     }
-    
-    switch (borderpart)
-    {
-        case 0:
-            borderY = approach(borderY, 43, borderVsp);
-            borderVsp += 0.5;
-            
-            if (borderY >= 43)
-                borderpart++;
-            
-            break;
-        
-        case 1:
-            borderY = lerp(borderY, 37-abs(sin((current_time/1000)*pi))*5, 0.15);
-            break;
-    }
+	if borderpart
+		borderY = lerp(borderY, 37-abs(sin((current_time/1000)*pi))*5, 0.15)
+	else
+	{
+		borderY = approach(borderY, 43, borderVsp)
+		borderVsp += 0.5
+		if borderY >= 43
+			borderpart = 1
+	}
 }
 else
 {
-    borderpart = 0;
-    borderVsp = 0;
-    borderY = approach(borderY, -160, 5);
-    sprite_index = spr_idle;
+    borderpart = 0
+    borderVsp = 0
+    borderY = approach(borderY, -140.16 * borderscaleYmult, 5)
+    sprite_index = spr_idle
 }
 if borderY > -140.16 * borderscaleYmult
 {

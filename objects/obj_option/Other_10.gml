@@ -8,7 +8,7 @@ miltwocredits_credits =
 	[
 		"Pawkone",
 		"director : coder : artist : ideas : etc",
-		mu_bossbacon, mu_hub_halloween,
+		mu_bossbacon,
 		
 		bg_boss_bacon1, bg_boss_bacon2, bg_boss_bacon3, spr_dressermenu_palgridS,
 		spr_milton_rollstart, spr_baconsmacon_deadlintro, spr_baconsmacon_deadloop,
@@ -26,7 +26,7 @@ miltwocredits_credits =
 		mu_peppernilap1,
 		
 		spr_pepperni_idle, spr_milton_mach1, spr_milton_mach2, spr_milton_mach3turn,
-		spr_milton_wallslide, spr_player0_groundpoundstart, spr_player0_groundpound,
+		spr_milton_wallclimb, spr_player0_groundpoundstart, spr_player0_groundpound,
 		spr_player0_groundpoundbump, spr_player0_groundpoundland, spr_playersoda_idle,
 		spr_tv_soda, spr_dressermenu_palgridSODA,  spr_dressermenu_palgrid,
 		spr_dressermenu_palgridPOM, spr_dressermenu_palgridB0, spr_dressermenu_palgridB1,

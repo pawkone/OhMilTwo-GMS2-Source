@@ -40,6 +40,9 @@
     "name":"spr_cabbit",
     "path":"sprites/spr_cabbit/spr_cabbit.yy",
   },
-  "spriteMaskId":null,
+  "spriteMaskId":{
+    "name":"spr_cabbit",
+    "path":"sprites/spr_cabbit/spr_cabbit.yy",
+  },
   "visible":true,
 }

@@ -1,1 +1,0 @@
-titlecard = [spr_titlecardYard, mu_tc_yard]

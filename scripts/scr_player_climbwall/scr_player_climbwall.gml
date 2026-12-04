@@ -10,18 +10,10 @@ function scr_player_climbwall()
     vsp = -verticalMovespeed;
     var move = pky_right + pky_left;
     
-    if (character != chars.milton)
-    {
-        if (move == xscale)
-            verticalMovespeed = approach(verticalMovespeed, 20, 0.15);
-    }
+    if character != chars.milton
+		verticalMovespeed = approach(verticalMovespeed, 20, (move == xscale) * 0.15)
     else
-    {
-        verticalMovespeed = approach(verticalMovespeed, -5, 0.2);
-        
-        if (sprite_index == sprites.wallclimb)
-            sprite_index = spr_milton_wallslide;
-    }
+        verticalMovespeed = approach(verticalMovespeed, -5, 0.17)
     
     buffers.afterimageBlur = approach(buffers.afterimageBlur, 0, 1);
     
@@ -45,6 +37,7 @@ function scr_player_climbwall()
         state = scr_player_jump;
         movespeed = -5;
         sprite_index = sprites.fall;
+		exit
     }
     
     wallgrab--;
@@ -96,6 +89,7 @@ function scr_player_climbwall()
                 break;
             }
         }
+		exit
     }
     
     if (jumpBuffer > 8) && (character != chars.bacon_dream)
@@ -122,6 +116,7 @@ function scr_player_climbwall()
         jumpstop = false;
         sprite_index = sprites.walljumpstart;
         image_index = 0;
+		exit
     }
 	else if (character == chars.bacon_dream)
 	{
@@ -133,6 +128,7 @@ function scr_player_climbwall()
 	        movespeed = 0;
 	        image_index = 0;
 	        state = scr_player_dreambounce;
+			exit
 		}
 	}
 
@@ -144,6 +140,7 @@ function scr_player_climbwall()
         movespeed = abs(movespeed);
         if (movespeed < 12)
             movespeed = 12;
+		exit
     }
 	else if (pky_down2 && isMildred)
     {
@@ -156,6 +153,7 @@ function scr_player_climbwall()
         image_index = 0;
         squashX = 1.3;
         squashY = 0.8;
+		exit
     }
     
     if (place_meeting(x, y - 1, obj_solid))
@@ -165,5 +163,6 @@ function scr_player_climbwall()
         image_index = 0;
         state = scr_player_freefallland;
         plrsnds_play(sfx.slam, x, y);
+		exit
     }
 }

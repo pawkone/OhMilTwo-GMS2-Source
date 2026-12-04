@@ -12,7 +12,5 @@ boxart = spr_flobox
 text = "[wave]Hey bro! I'm a placeholder Bro! What's up Bro? It's me Bro! Your step-uncle Flo, Bro!";
 depth = 10;
 surf = -4
-BGX = 0;
-BGY = 0;
 snd_voicestr = "event:/Sfx/General/Hub/Granny/granny";
 snd_voice = -4;

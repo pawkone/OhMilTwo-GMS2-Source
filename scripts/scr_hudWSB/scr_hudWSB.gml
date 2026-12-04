@@ -104,9 +104,7 @@ function scr_hudWSB_step()
 						}
 						else
 						{
-							var _se = 0
-							try{_se = obj_handlerCamera.isSecretStart}catch(e){}
-							if (_se)
+							if (obj_handlerMusic.isSecretStart)
 						        _cur = _sprites.secret
 						    else if (global.combo.amt >= 15)
 						        _cur = _sprites.combo
@@ -388,11 +386,8 @@ function scr_hudWSB_draw()
 		    draw_set_font(global.bigfont);
 		    draw_set_halign(fa_center);
 			
-			var _se = 0
-			try{_se = obj_handlerCamera.isSecretStart}catch(e){}
-			var putdown = _se || global.escapeTimer <= 0
-			var alt_putdown = !putdown && obj_handlerMusic.captions.file != "" && (obj_handlerMusic.captions.old < 0 || obj_handlerMusic.captions.str[obj_handlerMusic.captions.old] != "") && y <= 540 - 32
-	        y = approach(y, putdown ? (540 + 100) : (alt_putdown ? (540 - 32) : (540 - 80)), putdown ? 15 : (alt_putdown ? 3 : 1));
+			var putdown = obj_handlerMusic.isSecretStart || global.escapeTimer <= 0
+	        y = approach(y, putdown ? (540 + 100) : (obj_handlerMusic.drawingcaption ? (540 - 32) : (540 - 80)), putdown ? 15 : (obj_handlerMusic.drawingcaption ? 3 : 1));
 	        var _realy = lerp(540+100, y, _ha)
 			var _width = sprite_get_width(spr_timerBar), _height = sprite_get_height(spr_timerBar);
 	        var _chunkFill = 1 - (global.escapeTimer / global.escapeMaxTimer);

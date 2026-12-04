@@ -1,3 +1,5 @@
+drawingcaption = false
+
 global.songCurInf = {};
 pitchLrp = 1
 musicDetails = ds_map_create();

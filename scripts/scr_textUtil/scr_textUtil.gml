@@ -39,6 +39,23 @@ function parse_textEX(arg0, arg1, arg2)
     for (var i = 1; i <= string_length(arg0); i++)
     {
         var _letter = string_char_at(arg0, i)
+		if _letter == " "
+		{
+			var _word = ""
+			for (var c = i + 1; c <= string_length(arg0); c++)
+			{
+				var _lt = string_char_at(arg0, c)
+				if _lt == " " || _lt == "#" || _lt == "[" break
+				_word += _lt
+			}
+			if _lX + string_width(_word) >= arg1
+			{
+				array_push(_lines, _lX)
+				_line += 1
+				_lX = 0
+				_lY += arg2
+			}
+		}
         var _str = [0, _letter, _lX, _lY, _lX, _lY, _effect, _line, -4]
         switch _letter
         {
@@ -101,12 +118,12 @@ function parse_textEX(arg0, arg1, arg2)
     return [_stringArr, _lines, _lY]
 }
 
-function draw_textEX(arg0, arg1, arg2)
+function draw_textEX(arg0, arg1, arg2, arg3 = -1)
 {
 	var _pFont = draw_get_font(), _pTxt = $"{arg2}_{_pFont}", _textCache = -4
     if !ds_map_exists(global.textCache, _pTxt)
 	{
-		_textCache = parse_textEX(arg2, string_width(arg2), string_height("ABCDEFGHIJKLMNOPQRSTUVWXYZ"))
+		_textCache = parse_textEX(arg2, arg3 >= 0 ? arg3 : string_width(arg2), string_height("ABCDEFGHIJKLMNOPQRSTUVWXYZ"))
 		ds_map_add(global.textCache, _pTxt, _textCache)
 	}
 	else
