@@ -1,15 +1,17 @@
 {
-  "$GMSound":"",
+  "$GMSound":"v2",
   "%Name":"sfx_player_pom_slam",
   "audioGroupId":{
     "name":"ag_sound",
     "path":"audiogroups/ag_sound",
   },
   "bitDepth":1,
-  "bitRate":128,
+  "channelFormat":0,
   "compression":0,
+  "compressionQuality":4,
   "conversionMode":0,
   "duration":1.4628571,
+  "exportDir":"",
   "name":"sfx_player_pom_slam",
   "parent":{
     "name":"baconPrecrashout",
@@ -20,6 +22,5 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"sfx_player_pom_slam.mp3",
-  "type":0,
   "volume":0.65,
 }

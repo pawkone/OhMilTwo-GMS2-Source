@@ -1,15 +1,17 @@
 {
-  "$GMSound":"",
+  "$GMSound":"v2",
   "%Name":"sfx_ttwob_beakerdestroy2",
   "audioGroupId":{
     "name":"ag_sound",
     "path":"audiogroups/ag_sound",
   },
   "bitDepth":1,
-  "bitRate":128,
+  "channelFormat":0,
   "compression":0,
+  "compressionQuality":4,
   "conversionMode":0,
   "duration":0.88816327,
+  "exportDir":"",
   "name":"sfx_ttwob_beakerdestroy2",
   "parent":{
     "name":"Sounds",
@@ -20,6 +22,5 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"sfx_ttwob_beakerdestroy2.wav",
-  "type":0,
   "volume":1.0,
 }

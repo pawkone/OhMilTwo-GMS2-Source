@@ -1,15 +1,17 @@
 {
-  "$GMSound":"",
+  "$GMSound":"v2",
   "%Name":"sfx_skatenic_hurt",
   "audioGroupId":{
     "name":"ag_sound",
     "path":"audiogroups/ag_sound",
   },
   "bitDepth":1,
-  "bitRate":128,
+  "channelFormat":0,
   "compression":0,
+  "compressionQuality":4,
   "conversionMode":0,
   "duration":1.8152834,
+  "exportDir":"",
   "name":"sfx_skatenic_hurt",
   "parent":{
     "name":"skatenic",
@@ -20,6 +22,5 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"sfx_skatenic_hurt.ogg",
-  "type":0,
   "volume":0.75,
 }

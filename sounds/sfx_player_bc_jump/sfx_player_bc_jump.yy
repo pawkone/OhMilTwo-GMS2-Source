@@ -1,15 +1,17 @@
 {
-  "$GMSound":"",
+  "$GMSound":"v2",
   "%Name":"sfx_player_bc_jump",
   "audioGroupId":{
     "name":"ag_sound",
     "path":"audiogroups/ag_sound",
   },
   "bitDepth":1,
-  "bitRate":128,
+  "channelFormat":0,
   "compression":0,
+  "compressionQuality":4,
   "conversionMode":0,
   "duration":1.1650567,
+  "exportDir":"",
   "name":"sfx_player_bc_jump",
   "parent":{
     "name":"baconCrashout",
@@ -20,6 +22,5 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"sfx_player_bc_jump.wav",
-  "type":0,
   "volume":1.0,
 }

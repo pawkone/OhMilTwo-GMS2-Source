@@ -1,15 +1,17 @@
 {
-  "$GMSound":"",
+  "$GMSound":"v2",
   "%Name":"mu_tc_shellcity",
   "audioGroupId":{
     "name":"ag_music",
     "path":"audiogroups/ag_music",
   },
   "bitDepth":1,
-  "bitRate":128,
+  "channelFormat":0,
   "compression":1,
+  "compressionQuality":4,
   "conversionMode":0,
   "duration":4.5417686,
+  "exportDir":"",
   "name":"mu_tc_shellcity",
   "parent":{
     "name":"Titlecards",
@@ -20,6 +22,5 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"mu_tc_shellcity.ogg",
-  "type":0,
   "volume":1.0,
 }

@@ -29,7 +29,7 @@
   "physicsShapePoints":[],
   "physicsStartAwake":true,
   "properties":[
-    {"$GMObjectProperty":"v1","%Name":"targetRoom","filters":[
+    {"$GMObjectProperty":"v2","%Name":"targetRoom","filters":[
         "GMRoom",
       ],"listItems":[],"multiselect":false,"name":"targetRoom","rangeEnabled":false,"rangeMax":0.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"noone","varType":5,},
   ],

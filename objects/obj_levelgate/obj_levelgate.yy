@@ -33,8 +33,8 @@
   "physicsShapePoints":[],
   "physicsStartAwake":true,
   "properties":[
-    {"$GMObjectProperty":"v1","%Name":"level","filters":[],"listItems":[],"multiselect":false,"name":"level","rangeEnabled":false,"rangeMax":0.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"\"yard\"","varType":2,},
-    {"$GMObjectProperty":"v1","%Name":"targetRoom","filters":[],"listItems":[],"multiselect":false,"name":"targetRoom","rangeEnabled":false,"rangeMax":0.0,"rangeMin":0.0,"resource":{"name":"yard_1","path":"rooms/yard_1/yard_1.yy",},"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"yard_1","varType":5,},
+    {"$GMObjectProperty":"v2","%Name":"level","filters":[],"listItems":[],"multiselect":false,"name":"level","rangeEnabled":false,"rangeMax":0.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"\"yard\"","varType":2,},
+    {"$GMObjectProperty":"v2","%Name":"targetRoom","filters":[],"listItems":[],"multiselect":false,"name":"targetRoom","rangeEnabled":false,"rangeMax":0.0,"rangeMin":0.0,"resource":{"name":"yard_1","path":"rooms/yard_1/yard_1.yy",},"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"yard_1","varType":5,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

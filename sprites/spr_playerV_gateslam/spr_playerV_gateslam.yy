@@ -1,5 +1,5 @@
 {
-  "$GMSprite":"",
+  "$GMSprite":"v2",
   "%Name":"spr_playerV_gateslam",
   "bboxMode":0,
   "bbox_bottom":96,
@@ -12,13 +12,13 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"","%Name":"6b8e60da-d005-4634-a220-9ff82a6471d5","name":"6b8e60da-d005-4634-a220-9ff82a6471d5","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"b222af4a-9a91-4f28-8fbf-1ddc09a1d6fa","name":"b222af4a-9a91-4f28-8fbf-1ddc09a1d6fa","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"65fe3655-16f7-4ddc-8849-2ad83d18d70d","name":"65fe3655-16f7-4ddc-8849-2ad83d18d70d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"1a89b1fc-fa06-4d51-b054-2b3d2fe5e0af","name":"1a89b1fc-fa06-4d51-b054-2b3d2fe5e0af","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"f395a66b-aee8-42e8-82a3-bbfc70fe3161","name":"f395a66b-aee8-42e8-82a3-bbfc70fe3161","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"aeb0fa4b-096c-4ce9-9ea4-b4870169c7f6","name":"aeb0fa4b-096c-4ce9-9ea4-b4870169c7f6","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"","%Name":"d655c5cb-e4e3-4619-b85a-0c1432f67bc4","name":"d655c5cb-e4e3-4619-b85a-0c1432f67bc4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"6b8e60da-d005-4634-a220-9ff82a6471d5","name":"6b8e60da-d005-4634-a220-9ff82a6471d5","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"b222af4a-9a91-4f28-8fbf-1ddc09a1d6fa","name":"b222af4a-9a91-4f28-8fbf-1ddc09a1d6fa","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"65fe3655-16f7-4ddc-8849-2ad83d18d70d","name":"65fe3655-16f7-4ddc-8849-2ad83d18d70d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"1a89b1fc-fa06-4d51-b054-2b3d2fe5e0af","name":"1a89b1fc-fa06-4d51-b054-2b3d2fe5e0af","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"f395a66b-aee8-42e8-82a3-bbfc70fe3161","name":"f395a66b-aee8-42e8-82a3-bbfc70fe3161","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"aeb0fa4b-096c-4ce9-9ea4-b4870169c7f6","name":"aeb0fa4b-096c-4ce9-9ea4-b4870169c7f6","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"d655c5cb-e4e3-4619-b85a-0c1432f67bc4","name":"d655c5cb-e4e3-4619-b85a-0c1432f67bc4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
@@ -38,7 +38,7 @@
   "resourceType":"GMSprite",
   "resourceVersion":"2.0",
   "sequence":{
-    "$GMSequence":"",
+    "$GMSequence":"v1",
     "%Name":"spr_playerV_gateslam",
     "autoRecord":true,
     "backdropHeight":768,
@@ -74,27 +74,13 @@
     "timeUnits":1,
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6b8e60da-d005-4634-a220-9ff82a6471d5","path":"sprites/spr_playerV_gateslam/spr_playerV_gateslam.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"e7382166-12d7-46ab-bbf0-3a23116f1772","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"b222af4a-9a91-4f28-8fbf-1ddc09a1d6fa","path":"sprites/spr_playerV_gateslam/spr_playerV_gateslam.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"7e47d476-3621-4e87-8bdb-c6923ad94afc","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"65fe3655-16f7-4ddc-8849-2ad83d18d70d","path":"sprites/spr_playerV_gateslam/spr_playerV_gateslam.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"98b73326-fc59-4fb2-9c85-075daf929a0b","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"1a89b1fc-fa06-4d51-b054-2b3d2fe5e0af","path":"sprites/spr_playerV_gateslam/spr_playerV_gateslam.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"e3a06116-e160-4c61-a8c9-86d33ec33ed4","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f395a66b-aee8-42e8-82a3-bbfc70fe3161","path":"sprites/spr_playerV_gateslam/spr_playerV_gateslam.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"660c54e7-0339-4643-b351-100cce3ca1f0","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"aeb0fa4b-096c-4ce9-9ea4-b4870169c7f6","path":"sprites/spr_playerV_gateslam/spr_playerV_gateslam.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"66e6c687-c086-4bb7-afd7-e5b72f8bc0b6","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
-            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"d655c5cb-e4e3-4619-b85a-0c1432f67bc4","path":"sprites/spr_playerV_gateslam/spr_playerV_gateslam.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"fb34263b-80ec-4bb4-804f-e23cb6ba854f","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{"0":{"$SpriteFrameKeyframe":"","Id":{"name":"6b8e60da-d005-4634-a220-9ff82a6471d5","path":"sprites/spr_playerV_gateslam/spr_playerV_gateslam.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},},"Disabled":false,"id":"e7382166-12d7-46ab-bbf0-3a23116f1772","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{"0":{"$SpriteFrameKeyframe":"","Id":{"name":"b222af4a-9a91-4f28-8fbf-1ddc09a1d6fa","path":"sprites/spr_playerV_gateslam/spr_playerV_gateslam.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},},"Disabled":false,"id":"7e47d476-3621-4e87-8bdb-c6923ad94afc","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{"0":{"$SpriteFrameKeyframe":"","Id":{"name":"65fe3655-16f7-4ddc-8849-2ad83d18d70d","path":"sprites/spr_playerV_gateslam/spr_playerV_gateslam.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},},"Disabled":false,"id":"98b73326-fc59-4fb2-9c85-075daf929a0b","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{"0":{"$SpriteFrameKeyframe":"","Id":{"name":"1a89b1fc-fa06-4d51-b054-2b3d2fe5e0af","path":"sprites/spr_playerV_gateslam/spr_playerV_gateslam.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},},"Disabled":false,"id":"e3a06116-e160-4c61-a8c9-86d33ec33ed4","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{"0":{"$SpriteFrameKeyframe":"","Id":{"name":"f395a66b-aee8-42e8-82a3-bbfc70fe3161","path":"sprites/spr_playerV_gateslam/spr_playerV_gateslam.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},},"Disabled":false,"id":"660c54e7-0339-4643-b351-100cce3ca1f0","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{"0":{"$SpriteFrameKeyframe":"","Id":{"name":"aeb0fa4b-096c-4ce9-9ea4-b4870169c7f6","path":"sprites/spr_playerV_gateslam/spr_playerV_gateslam.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},},"Disabled":false,"id":"66e6c687-c086-4bb7-afd7-e5b72f8bc0b6","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{"0":{"$SpriteFrameKeyframe":"","Id":{"name":"d655c5cb-e4e3-4619-b85a-0c1432f67bc4","path":"sprites/spr_playerV_gateslam/spr_playerV_gateslam.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},},"Disabled":false,"id":"fb34263b-80ec-4bb4-804f-e23cb6ba854f","IsCreationKey":false,"Key":6.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

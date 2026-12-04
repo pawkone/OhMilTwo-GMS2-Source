@@ -1,10 +1,10 @@
 {
-  "$GMProject":"",
+  "$GMProject":"v1",
   "%Name":"miltwo",
   "AudioGroups":[
-    {"$GMAudioGroup":"","%Name":"audiogroup_default","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
-    {"$GMAudioGroup":"","%Name":"ag_music","name":"ag_music","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
-    {"$GMAudioGroup":"","%Name":"ag_sound","name":"ag_sound","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+    {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+    {"$GMAudioGroup":"v1","%Name":"ag_music","exportDir":"","name":"ag_music","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
+    {"$GMAudioGroup":"v1","%Name":"ag_sound","exportDir":"","name":"ag_sound","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
   ],
   "configs":{
     "children":[],
@@ -257,6 +257,7 @@
     {"$GMFolder":"","%Name":"1 Way Backyard (Mangrove)","folderPath":"folders/Tilesets/Levels/1 Way Backyard (Mangrove).yy","name":"1 Way Backyard (Mangrove)","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"2 Beaker Frontyard","folderPath":"folders/Tilesets/Levels/2 Beaker Frontyard.yy","name":"2 Beaker Frontyard","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
+  "ForcedPrefabProjectReferences":[],
   "IncludedFiles":[
     {"$GMIncludedFile":"","%Name":"fmod_mas.bank","CopyToMask":-1,"filePath":"datafiles/data","name":"fmod_mas.bank","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"fmod_mas.strings.bank","CopyToMask":-1,"filePath":"datafiles/data","name":"fmod_mas.strings.bank","resourceType":"GMIncludedFile","resourceVersion":"2.0",},

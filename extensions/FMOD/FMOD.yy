@@ -1,5 +1,5 @@
 {
-  "$GMExtension":"",
+  "$GMExtension":"v1",
   "%Name":"FMOD",
   "androidactivityinject":"",
   "androidclassname":"Fmod_Android",
@@ -18,7 +18,7 @@
   "exportToGame":true,
   "extensionVersion":"1.1.1",
   "files":[
-    {"$GMExtensionFile":"","%Name":"YYFMOD.ext","constants":[],"copyToTargets":3035426153142681806,"filename":"YYFMOD.ext","final":"","functions":[
+    {"$GMExtensionFile":"v1","%Name":"YYFMOD.ext","constants":[],"copyToTargets":3035426153142681806,"filename":"YYFMOD.ext","final":"","functions":[
         {"$GMExtensionFunction":"","%Name":"fmod_channel_set_frequency","argCount":0,"args":[2,2,],"documentation":"/// @desc\n\r/// @param {real} channel_ref \n\r/// @param {real} frequency \n\r/// @returns {real}\n\r","externalName":"fmod_channel_set_frequency","help":"fmod_channel_set_frequency(channel_ref, frequency)","hidden":false,"kind":1,"name":"fmod_channel_set_frequency","resourceType":"GMExtensionFunction","resourceVersion":"2.0","returnType":2,},
         {"$GMExtensionFunction":"","%Name":"fmod_channel_get_frequency","argCount":0,"args":[2,],"documentation":"/// @desc\n\r/// @param {real} channel_ref \n\r/// @returns {real}\n\r","externalName":"fmod_channel_get_frequency","help":"fmod_channel_get_frequency(channel_ref)","hidden":false,"kind":1,"name":"fmod_channel_get_frequency","resourceType":"GMExtensionFunction","resourceVersion":"2.0","returnType":2,},
         {"$GMExtensionFunction":"","%Name":"fmod_channel_set_priority","argCount":0,"args":[2,2,],"documentation":"/// @desc\n\r/// @param {real} channel_ref \n\r/// @param {real} priority \n\r/// @returns {real}\n\r","externalName":"fmod_channel_set_priority","help":"fmod_channel_set_priority(channel_ref, priority)","hidden":false,"kind":1,"name":"fmod_channel_set_priority","resourceType":"GMExtensionFunction","resourceVersion":"2.0","returnType":2,},
@@ -511,7 +511,7 @@
         {"$GMExtensionFunction":"","%Name":"fmod_system_get_user_data","argCount":0,"args":[2,],"documentation":"/// @desc\n\r/// @param {real} channel_control_ref \n\r/// @returns {real}\n\r","externalName":"fmod_system_get_user_data","help":"fmod_system_get_user_data(channel_control_ref)","hidden":false,"kind":1,"name":"fmod_system_get_user_data","resourceType":"GMExtensionFunction","resourceVersion":"2.0","returnType":2,},
         {"$GMExtensionFunction":"","%Name":"fmod_fetch_callbacks","argCount":0,"args":[1,2,],"documentation":"/// @desc\n\r/// @param {Pointer} buffer \n\r/// @param {real} length \n\r/// @returns {real}\n\r","externalName":"fmod_fetch_callbacks","help":"fmod_internal_callback_get(buffer, length)","hidden":true,"kind":1,"name":"fmod_fetch_callbacks","resourceType":"GMExtensionFunction","resourceVersion":"2.0","returnType":2,},
         {"$GMExtensionFunction":"","%Name":"fmod_last_result","argCount":0,"args":[],"documentation":"/// @desc\r\n/// @returns {enum.FMOD_RESULT}\r\n","externalName":"fmod_last_result","help":"fmod_last_result()","hidden":false,"kind":1,"name":"fmod_last_result","resourceType":"GMExtensionFunction","resourceVersion":"2.0","returnType":2,},
-      ],"init":"","kind":1,"name":"YYFMOD.ext","order":[],"origname":"","ProxyFiles":[
+      ],"init":"","kind":1,"name":"YYFMOD.ext","origname":"","ProxyFiles":[
         {"$GMProxyFile":"","%Name":"YYFMOD_x64.dll","name":"YYFMOD_x64.dll","resourceType":"GMProxyFile","resourceVersion":"2.0","TargetMask":6,},
       ],"resourceType":"GMExtensionFile","resourceVersion":"2.0","uncompress":false,"usesRunnerInterface":true,},
   ],
@@ -533,8 +533,10 @@
     {"$GMExtensionFrameworkEntry":"","%Name":"libYYFMOD.xcframework","embed":0,"name":"libYYFMOD.xcframework","resourceType":"GMExtensionFrameworkEntry","resourceVersion":"2.0","weakReference":false,},
   ],
   "license":"",
+  "maccodeinjection":"",
   "maccompilerflags":"",
   "maclinkerflags":"",
+  "macProps":false,
   "macsourcedir":"",
   "name":"FMOD",
   "options":[
