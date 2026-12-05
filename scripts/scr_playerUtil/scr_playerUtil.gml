@@ -27,112 +27,57 @@ function is_transfo_kill(_state = state)
 
 function hurt_player(arg0 = -4)
 {
-    with (obj_player)
+    with obj_player
     {
-        if is_transfo_all()
+        if is_transfo_all() || i_frame > 0
             exit
-			
-		if i_frame > 0
-            exit
-		
+		sprite_index = spr_player_hurt
         FMODevent_oneshot("event:/Sfx/Player/hurt", x, y);
 		plrsnds_play(sfx.voice_hurt, x,y)
-        global.collect -= 100;
-        
-        if (global.collect < 0)
-            global.collect = 0;
-        
-        global.combo.timer -= 25;
-        global.combo.timer = clamp(global.combo.timer, 0, 60);
-        i_frame = 100;
-        var sameFace = true;
-        
-        if (arg0 != -4)
+        global.collect = max(0, global.collect-100)
+        global.combo.timer = clamp(global.combo.timer - 25, 0, 60)
+        if instance_exists(arg0) && sign(x - arg0.x) == xscale
+		{
+			sprite_index = spr_player_hurtBehind
+			xscale *= -1
+		}
+		i_frame = 100
+		flash = true
+		hsp = 8 * xscale
+		vsp = -12
+        state = scr_player_hurt
+		var _sn1 = sprite_get_number(spr_baddie_gibs)-1, _sn2 = sprite_get_number(spr_slapstar)-1
+        repeat 8
         {
-            var facing = sign(x - arg0.x);
-            sameFace = xscale == facing;
-            
-            if (facing != 0)
-                xscale = facing;
+            create_particleDebri(spr_baddie_gibs, irandom(_sn1), x, y, 1, -5)
+            create_particleDebri(spr_slapstar, irandom(_sn2), x, y, 1, -5)
         }
-        
-        hsp = 8 * xscale;
-        sprite_index = !sameFace ? spr_player_hurt : spr_player_hurt2;
-        flash = true;
-        state = scr_player_hurt;
-        vsp = -12;
-        
-        repeat (8)
-        {
-            create_particleDebri(spr_baddie_gibs, irandom_range(0, sprite_get_number(spr_baddie_gibs)), x, y, 1, -5);
-            create_particleDebri(spr_slapstar, irandom_range(0, sprite_get_number(spr_slapstar)), x, y, 1, -5);
-        }
-        
-        create_particleStatic(spr_hurteffect, x, y, 1);
+        create_particleStatic(spr_hurteffect, x, y, 1)
     }
 }
 
 function doBump(arg0, arg1 = 4)
 {
-    var old_x = x;
-    var old_y = y;
-    x += (xscale * arg1);
-    var ty = try_solid(0, -1, obj_solid, arg0);
-    x = old_x;
-    
-    if (ty != -1)
-    {
-        y -= ty;
-        x += xscale;
-        
-        if (scr_solid(x, y))
-        {
-            x = old_x;
-            y = old_y;
-            return true;
-        }
-        
-        return false;
-    }
-    
-    return true;
+	var i = 0
+	for (; i < arg0; i++)
+	{
+		if !scr_solid(x + (xscale * arg1), y - i)
+			break
+	}
+	i++
+	if i >= 0 && !scr_solid(x + xscale, y - i)
+	{
+		y -= i
+		x += xscale
+	}
+	return true
 }
 
-function try_solid(arg0, arg1, arg2, arg3)
-{
-    var old_x = x;
-    var old_y = y;
-    var n = -1;
-    
-    for (var i = 0; i < arg3; i++)
-    {
-        x += arg0;
-        y += arg1;
-        
-        if (!scr_solid(x, y))
-        {
-            n = i + 1;
-            break;
-        }
-    }
-    
-    x = old_x;
-    y = old_y;
-    return n;
-}
-
-function scr_rankGetIsP()
-{
-    return global.treasure && global.collect >= global.Srank && !global.combo.dropped && global.secretCount >= 3 && global.escapeLap >= 2;
-}
+function scr_rankGetIsP(){return global.treasure && scr_rankGetIndex() >= 4 && !global.combo.dropped && global.secretCount >= 3 && global.escapeLap >= 2}
 function scr_rankGetIndex()
 {
 	if global.collect >= global.Srank
-	{
-		if scr_rankGetIsP()
-			return 5
-	    return 4
-	}
+	    return scr_rankGetIsP() + 4
 	else if global.collect >= global.Arank
 	    return 3
 	else if global.collect >= global.Brank
@@ -308,20 +253,9 @@ function doGrab()
 
 function slope_momentum(arg0 = 0.1, arg1 = 0)
 {
-    var _obj = instance_place(x, y + 1, obj_slope);
-    if (instance_exists(_obj))
-    {
-		if (scr_slope(x, y + 1))
-		{
-	        if (sign(_obj.image_xscale) != xscale)
-	        {
-	            if (movespeed < 20)
-	                movespeed += arg0;
-	        }
-	        else
-	            movespeed -= arg1;
-		}
-    }
+	var _obj = instance_place(x, y + 1, obj_slope)
+	if _obj && scr_slope(x, y + 1)
+		movespeed += (sign(_obj.image_xscale) != xscale) ? (movespeed < 20) * arg0 : -arg1
 }
 
 function doTaunt(_force = false, _supertauntenabled = true)

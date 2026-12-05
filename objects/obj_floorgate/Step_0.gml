@@ -50,7 +50,7 @@ else
 					hsp = irandom(8) * xscale
 					vsp = -12
 					flash = true
-					sprite_index = irandom(1) ? spr_player_hurt : spr_player_hurt2
+					sprite_index = irandom(1) ? spr_player_hurt : spr_player_hurtBehind
 					image_index = 0
 					FMODevent_oneshot("event:/Sfx/Player/hurt", x, y)
 				}

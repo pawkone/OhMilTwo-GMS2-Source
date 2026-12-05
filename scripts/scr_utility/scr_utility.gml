@@ -149,31 +149,24 @@ function scr_cutoff()
 
 function in_camera(arg0 = bbox_left, arg1 = bbox_right, arg2 = bbox_bottom, arg3 = bbox_top)
 {
-    var camx = camera_get_view_x(view_camera[0]);
-    var camy = camera_get_view_y(view_camera[0]);
-    var camw = camera_get_view_width(view_camera[0]);
-    var camh = camera_get_view_height(view_camera[0]);
-    return arg0 < (camx + camw) && arg1 > camx && arg3 < (camy + camh) && arg2 > camy;
+    var camx = camera_get_view_x(view_camera[0]), camy = camera_get_view_y(view_camera[0])
+    return arg0 < (camx + camera_get_view_width(view_camera[0])) && arg1 > camx && arg3 < (camy + camera_get_view_height(view_camera[0])) && arg2 > camy;
 }
 
 function tile_delete(arg0, arg1)
 {
-    var layers = layer_get_all();
-    
-    for (var i = 0; i < array_length(layers); i++)
-    {
-        var lay = layers[i];
-        var layer_name = layer_get_name(lay);
-        
-        if (layer_name != "Tiles_BG1" && layer_name != "Tiles_BG" && layer_name != "Tiles_BG2" && layer_name != "Tiles_BG3")
-        {
-            var ID = layer_get_id(layer_name);
-            var tilemapID = layer_tilemap_get_id(ID);
-            var tiledata = tilemap_get_at_pixel(tilemapID, arg0, arg1);
-            tile_set_empty(tiledata);
-            tilemap_set_at_pixel(tilemapID, 0, arg0, arg1);
-        }
-    }
+	var layers = layer_get_all()
+	for (var i = 0; i < array_length(layers); i++)
+	{
+		var lay = layers[i]
+		var layer_name = layer_get_name(lay)
+		if layer_name != "Tiles_BG1" && layer_name != "Tiles_BG" && layer_name != "Tiles_BG2" && layer_name != "Tiles_BG3"
+		{
+			var tilemapID = layer_tilemap_get_id(lay)
+			tile_set_empty(tilemap_get_at_pixel(tilemapID, arg0, arg1))
+			tilemap_set_at_pixel(tilemapID, 0, arg0, arg1)
+		}
+	}
 }
 
 function escape_background(arg0, arg1)
@@ -181,17 +174,13 @@ function escape_background(arg0, arg1)
     for (var i = 0; i < array_length(layers_name); i++)
     {
         var BGID = layer_background_get_id(layer_get_id(layers_name[i]))
-        var BGSPR = layer_background_get_sprite(BGID)
 		if global.escapeActive
 		{
-	        if BGSPR == arg0
+	        if layer_background_get_sprite(BGID) == arg0
 	            layer_background_sprite(BGID, arg1)
 		}
-		else
-		{
-			if BGSPR == arg1
-				layer_background_sprite(BGID, arg0)
-		}
+		else if layer_background_get_sprite(BGID) == arg1
+			layer_background_sprite(BGID, arg0)
     }
 }
 
