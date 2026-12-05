@@ -69,6 +69,7 @@ function doBump(arg0, arg1 = 4)
 	{
 		y -= i
 		x += xscale
+		return false
 	}
 	return true
 }
