@@ -3,7 +3,7 @@ if textOld != text
 	textOld = text
 	draw_set_font(global.npcfont)
 	draw_set_halign(fa_left)
-	draw_textEX(0, -90000, text, 840)
+	draw_textEX(0, -90000, text, 820)
 	borderscaleYmult = (ds_map_find_value(global.textCache, $"{text}_{draw_get_font()}")[2]+64)/140.16
 	if surface_exists(surf)
 		surface_resize(surf, 896, ceil(140.16 * borderscaleYmult))
@@ -28,5 +28,5 @@ draw_sprite_ext(spr_npcborder, 0, borderX, borderY, 9.333333, 1.45 * borderscale
 draw_set_colour(c_black)
 draw_set_font(global.npcfont)
 draw_set_halign(fa_left)
-draw_textEX(borderX + 16, borderY + 10, text, 840)
+draw_textEX(borderX + 16, borderY + 10, text, 820)
 draw_set_colour(c_white)
