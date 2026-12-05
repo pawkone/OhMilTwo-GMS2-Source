@@ -87,6 +87,8 @@
     {"name":"inst_5C8F7C54","path":"rooms/beaker_1/beaker_1.yy",},
     {"name":"inst_5E7D46A9","path":"rooms/beaker_1/beaker_1.yy",},
     {"name":"inst_3CC410FC","path":"rooms/beaker_1/beaker_1.yy",},
+    {"name":"inst_4A421A8C","path":"rooms/beaker_1/beaker_1.yy",},
+    {"name":"inst_3BDE9F09","path":"rooms/beaker_1/beaker_1.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -253,6 +255,10 @@
         {"$GMRInstance":"v4","%Name":"inst_5C8F7C54","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5C8F7C54","objectId":{"name":"obj_destroyable_secret1","path":"objects/obj_destroyable_secret1/obj_destroyable_secret1.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.5,"scaleY":1.0,"x":416.0,"y":0.0,},
         {"$GMRInstance":"v4","%Name":"inst_5E7D46A9","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5E7D46A9","objectId":{"name":"obj_tiledestroy","path":"objects/obj_tiledestroy/obj_tiledestroy.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":5.0,"scaleY":1.0,"x":416.0,"y":64.0,},
         {"$GMRInstance":"v4","%Name":"inst_3CC410FC","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3CC410FC","objectId":{"name":"obj_doorA","path":"objects/obj_doorA/obj_doorA.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":480.0,"y":416.0,},
+        {"$GMRInstance":"v4","%Name":"inst_4A421A8C","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4A421A8C","objectId":{"name":"obj_hallway_vertical","path":"objects/obj_hallway_vertical/obj_hallway_vertical.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_hallway_vertical","path":"objects/obj_hallway_vertical/obj_hallway_vertical.yy",},"propertyId":{"name":"targetRoom","path":"objects/obj_hallway_vertical/obj_hallway_vertical.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"beaker_2",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":3.0,"scaleY":-2.0,"x":4224.0,"y":1120.0,},
+        {"$GMRInstance":"v4","%Name":"inst_3BDE9F09","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3BDE9F09","objectId":{"name":"obj_doorE","path":"objects/obj_doorE/obj_doorE.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":4224.0,"y":1056.0,},
       ],"layers":[],"name":"Instances_1","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":true,"visible":true,},
     {"$GMRAssetLayer":"","%Name":"Assets_1","assets":[
         {"$GMRSpriteGraphic":"v1","%Name":"graphic_32792001","animationSpeed":1.0,"colour":3103784959,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_32792001","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"ref_beaker1","path":"sprites/ref_beaker1/ref_beaker1.yy",},"x":0.0,"y":0.0,},
