@@ -10,8 +10,8 @@
   "name":"obj_potablePickup",
   "overriddenProperties":[],
   "parent":{
-    "name":"Collectibles",
-    "path":"folders/Objects/Stage Elements/Collectibles.yy",
+    "name":"Misc",
+    "path":"folders/Objects/Stage Elements/Collectibles/Misc.yy",
   },
   "parentObjectId":null,
   "persistent":false,

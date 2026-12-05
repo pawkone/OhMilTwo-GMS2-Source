@@ -12,7 +12,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Parent",
-    "path":"folders/Objects/Stage Elements/Enemies/Parent.yy",
+    "path":"folders/Objects/Stage Elements/Misc/Enemies Extras/Parent.yy",
   },
   "parentObjectId":null,
   "persistent":false,

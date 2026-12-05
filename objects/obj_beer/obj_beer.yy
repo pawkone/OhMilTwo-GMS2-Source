@@ -10,7 +10,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Surfing",
-    "path":"folders/Objects/Stage Elements/Misc/Transformations/Surfing.yy",
+    "path":"folders/Objects/Stage Elements/Misc/Transfo/Surfing.yy",
   },
   "parentObjectId":null,
   "persistent":false,

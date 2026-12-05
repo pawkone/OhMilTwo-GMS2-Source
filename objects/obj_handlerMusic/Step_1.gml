@@ -21,38 +21,39 @@ if !instance_exists(obj_handlerSecret) && global.level == "shell"
 }
 if !global.escapeActive
 {
-    panicStart = true;
-    if audio_is_playing(mu_lap3)
-		audio_stop_sound(mu_lap3)
-    if (FMODevent_isplaying(escapeInst))
-        fmod_studio_event_instance_stop(escapeInst, FMOD_STUDIO_STOP_MODE.ALLOWFADEOUT);
-}
-else if (panicStart == true)
-{
-    panicStart = false;
-	audio_stop_all()
-    if (!FMODevent_isplaying(escapeInst))
-        fmod_studio_event_instance_start(escapeInst);
+	if !panicStart
+	{
+	    panicStart = true
+	    if global.musicAsset == mu_lap3
+			stop_music(true, true)
+	    if FMODevent_isplaying(escapeInst)
+	        fmod_studio_event_instance_stop(escapeInst, FMOD_STUDIO_STOP_MODE.IMMEDIATE)
+	}
 }
 else
 {
-    if !fmod_studio_event_instance_get_paused(musicInst)
-        fmod_studio_event_instance_set_paused(musicInst, true);
-    
-	if (global.escapeLap == 3)
+	if panicStart
+	{
+	    panicStart = false
+		stop_music(true, true)
+	    if !FMODevent_isplaying(escapeInst)
+	        fmod_studio_event_instance_start(escapeInst)
+	}
+	
+	if global.escapeLap == 3
     {
-		if (FMODevent_isplaying(escapeInst))
+		if FMODevent_isplaying(escapeInst)
 		{
-			stop_music(false)
-			fmod_studio_event_instance_stop(escapeInst, FMOD_STUDIO_STOP_MODE.ALLOWFADEOUT);
+			stop_music(true, true)
+			fmod_studio_event_instance_stop(escapeInst, FMOD_STUDIO_STOP_MODE.IMMEDIATE);
 		}
         if !audio_is_playing(mu_lap3)
 			scr_music(mu_lap3, true)
     }
 	else
 	{
-		if audio_is_playing(mu_lap3)
-			audio_stop_sound(mu_lap3)
+	    if global.musicAsset == mu_lap3
+			stop_music(true, true)
 	    if (global.escapeLap == 2)
 	    {
 			var _arr = [
@@ -77,8 +78,8 @@ else
 						_not = false
 						if FMODevent_isplaying(escapeInst)
 						{
-							stop_music(false)
-							fmod_studio_event_instance_stop(escapeInst, FMOD_STUDIO_STOP_MODE.ALLOWFADEOUT)
+							stop_music(true, true)
+							fmod_studio_event_instance_stop(escapeInst, FMOD_STUDIO_STOP_MODE.IMMEDIATE)
 						}
 				        if !audio_is_playing(_arr[i][1])
 							scr_music(_arr[i][1], false)
@@ -112,8 +113,8 @@ else
 					{
 						if FMODevent_isplaying(escapeInst)
 						{
-							stop_music(false)
-							fmod_studio_event_instance_stop(escapeInst, FMOD_STUDIO_STOP_MODE.ALLOWFADEOUT)
+							stop_music(true, true)
+							fmod_studio_event_instance_stop(escapeInst, FMOD_STUDIO_STOP_MODE.IMMEDIATE)
 						}
 				        if !audio_is_playing(_arr[i][1])
 							scr_music(_arr[i][1], false)
@@ -125,44 +126,37 @@ else
 	}
 }
 
-if (instance_exists(obj_monolith))
+if instance_exists(obj_monolith)
 {
-    if (!FMODevent_isplaying(monolith) && !FMODevent_isstarting(monolith))
-        fmod_studio_event_instance_start(monolith);
-    fmod_studio_event_instance_set_paused(monolith, false);
-    var _cam = 0;
-    with (obj_monolith)
-        _cam = in_camera();
-    pillar = approach(pillar, _cam, 1/60);
+    if !FMODevent_isplaying(monolith) && !FMODevent_isstarting(monolith)
+        fmod_studio_event_instance_start(monolith)
+    fmod_studio_event_instance_set_paused(monolith, false)
+    var _cam = 0
+    with (obj_monolith) _cam = in_camera()
+    pillar = approach(pillar, _cam, 1/60)
 }
 else
 {
-    if (FMODevent_isplaying(monolith))
-        fmod_studio_event_instance_stop(monolith, FMOD_STUDIO_STOP_MODE.ALLOWFADEOUT);
-    
-    pillar = 0;
+    if FMODevent_isplaying(monolith)
+        fmod_studio_event_instance_stop(monolith, FMOD_STUDIO_STOP_MODE.ALLOWFADEOUT)
+    pillar = 0
 }
 
-fmod_studio_event_instance_set_parameter_by_name(monolith, "flitzani", pillar, true);
-fmod_studio_system_set_parameter_by_name("singer", voices, true);
-if (isSecret != isSecretStart)
+fmod_studio_event_instance_set_parameter_by_name(monolith, "flitzani", pillar, true)
+fmod_studio_system_set_parameter_by_name("singer", voices, true)
+if isSecret != isSecretStart
 {
-    isSecret = isSecretStart;
-    
-    if (isSecret)
+    isSecret = isSecretStart
+    if isSecret
     {
-		if audio_exists(global.music)
-			audio_pause_sound(global.music)
-		if audio_exists(global.musicOld)
-			audio_pause_sound(global.musicOld)
+		if audio_exists(global.music) audio_pause_sound(global.music)
+		if audio_exists(global.musicOld) audio_pause_sound(global.musicOld)
         fmod_studio_event_instance_set_timeline_position(secretInst, (fmod_studio_event_instance_get_timeline_position(musicInst) / FMODget_eventLength(music.regular)) * FMODget_eventLength(music.secret));
     }
 	else
 	{
-		if audio_exists(global.music)
-			audio_resume_sound(global.music)
-		if audio_exists(global.musicOld)
-			audio_resume_sound(global.musicOld)	
+		if audio_exists(global.music) audio_resume_sound(global.music)
+		if audio_exists(global.musicOld) audio_resume_sound(global.musicOld)	
 	}
 }
 
@@ -174,28 +168,6 @@ if global.escapeActive && !isSecret
 		instance_create(obj_player.x, obj_player.y, obj_hipnatuese)
 }
 
-var q = 0;
-
-if (musicInst >= 0)
-    q = fmod_studio_event_instance_get_timeline_position(musicInst);
-
-if (isSecret && secretInst >= 0)
-    q = fmod_studio_event_instance_get_timeline_position(secretInst);
-
-global.songCurInf.pos = q;
-var s = -4;
-
-if (musicInst != -4)
-    s = FMODget_path(musicInst);
-
-if (isSecret && secretInst >= 0)
-    s = FMODget_path(secretInst);
-
-currentMusic = s;
-fmod_studio_event_instance_set_paused(escapeInst, isSecret);
-
-if (musicInst >= 0)
-    fmod_studio_event_instance_set_paused(musicInst, isSecret || FMODevent_isplaying(escapeInst) || pauseMusic);
-
-if (secretInst >= 0)
-    fmod_studio_event_instance_set_paused(secretInst, !isSecret || pauseMusic);
+fmod_studio_event_instance_set_paused(escapeInst, isSecret)
+if musicInst >= 0 fmod_studio_event_instance_set_paused(musicInst, isSecret || FMODevent_isplaying(escapeInst) || pauseMusic)
+if secretInst >= 0 fmod_studio_event_instance_set_paused(secretInst, !isSecret || pauseMusic)

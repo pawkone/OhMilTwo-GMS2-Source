@@ -29,7 +29,8 @@ bpm = 100
 beatoffset = -4
 beatsoffset = -4
 
-scr_music(-4)
+with obj_handlerMusic
+	stop_music(true, true)
 
 var _jsondata = - 4
 var parsedJson = loadString($"data/mania_{name}.json")

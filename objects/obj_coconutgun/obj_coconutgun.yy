@@ -11,7 +11,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Coconut",
-    "path":"folders/Objects/Stage Elements/Misc/Transformations/Coconut.yy",
+    "path":"folders/Objects/Stage Elements/Misc/Transfo/Coconut.yy",
   },
   "parentObjectId":null,
   "persistent":false,

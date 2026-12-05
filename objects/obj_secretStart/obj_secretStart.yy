@@ -13,7 +13,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Dudle (Secret)",
-    "path":"folders/Objects/Gameplay Elemnts/Transport/Dudle (Secret).yy",
+    "path":"folders/Objects/Stage Elements/Transport/Dudle (Secret).yy",
   },
   "parentObjectId":null,
   "persistent":false,

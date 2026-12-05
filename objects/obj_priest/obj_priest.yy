@@ -10,8 +10,8 @@
   "name":"obj_priest",
   "overriddenProperties":[],
   "parent":{
-    "name":"Transformations",
-    "path":"folders/Objects/Stage Elements/Misc/Transformations.yy",
+    "name":"Transfo",
+    "path":"folders/Objects/Stage Elements/Misc/Transfo.yy",
   },
   "parentObjectId":null,
   "persistent":false,

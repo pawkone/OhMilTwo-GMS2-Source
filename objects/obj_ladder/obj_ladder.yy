@@ -9,8 +9,8 @@
   "name":"obj_ladder",
   "overriddenProperties":[],
   "parent":{
-    "name":"Collision",
-    "path":"folders/Objects/Gameplay Elemnts/Collision.yy",
+    "name":"!Collision",
+    "path":"folders/Objects/Stage Elements/!Collision.yy",
   },
   "parentObjectId":null,
   "persistent":false,

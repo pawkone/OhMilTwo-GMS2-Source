@@ -12,7 +12,7 @@ if (menu == 0)
 	if (pky_start2)
     {
 		with obj_handlerMusic
-			stop_music()
+			stop_music(true, true)
 		generalReset()
 		movespeed = 0
 		vsp = 0

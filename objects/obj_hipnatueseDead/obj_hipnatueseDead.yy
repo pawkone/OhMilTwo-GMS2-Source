@@ -13,7 +13,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Hipnatuese (Pizzaface)",
-    "path":"folders/Objects/Stage Elements/Enemies/Hipnatuese (Pizzaface).yy",
+    "path":"folders/Objects/Stage Elements/Misc/Hipnatuese (Pizzaface).yy",
   },
   "parentObjectId":null,
   "persistent":false,

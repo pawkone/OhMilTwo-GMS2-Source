@@ -8,8 +8,8 @@
   "name":"obj_platform",
   "overriddenProperties":[],
   "parent":{
-    "name":"Collision",
-    "path":"folders/Objects/Gameplay Elemnts/Collision.yy",
+    "name":"!Collision",
+    "path":"folders/Objects/Stage Elements/!Collision.yy",
   },
   "parentObjectId":null,
   "persistent":false,

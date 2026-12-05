@@ -9,8 +9,8 @@
   "name":"obj_waterNew",
   "overriddenProperties":[],
   "parent":{
-    "name":"Misc",
-    "path":"folders/Objects/Stage Elements/Misc.yy",
+    "name":"Unsorted",
+    "path":"folders/Objects/Stage Elements/Misc/Unsorted.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -7,7 +7,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Target Doors",
-    "path":"folders/Objects/Gameplay Elemnts/Transport/Target Doors.yy",
+    "path":"folders/Objects/Stage Elements/Transport/Target Doors.yy",
   },
   "parentObjectId":null,
   "persistent":false,

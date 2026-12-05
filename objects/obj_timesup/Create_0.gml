@@ -1,3 +1,5 @@
+with obj_handlerMusic
+	stop_music(true, true)
 x = 960 / 2;
 y = -200;
 snd = FMODcreate_event("event:/Music/General/timesup");
@@ -17,9 +19,6 @@ instance_destroy(obj_comboTitle)
 instance_destroy(obj_hipnatuese)
 instance_destroy(obj_hipnatueseDead)
 instance_destroy(obj_whiteflash)
-
-with (obj_handlerMusic)
-    stop_music();
 
 with (obj_player)
 {

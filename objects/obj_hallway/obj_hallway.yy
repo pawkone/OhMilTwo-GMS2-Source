@@ -10,8 +10,8 @@
   "name":"obj_hallway",
   "overriddenProperties":[],
   "parent":{
-    "name":"Transport",
-    "path":"folders/Objects/Gameplay Elemnts/Transport.yy",
+    "name":"Settable Room Warps",
+    "path":"folders/Objects/Stage Elements/Transport/Settable Room Warps.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -11,8 +11,8 @@
   "name":"obj_exitgate",
   "overriddenProperties":[],
   "parent":{
-    "name":"Stage Elements",
-    "path":"folders/Objects/Stage Elements.yy",
+    "name":"Transport",
+    "path":"folders/Objects/Stage Elements/Transport.yy",
   },
   "parentObjectId":null,
   "persistent":false,

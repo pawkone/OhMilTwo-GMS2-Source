@@ -13,8 +13,8 @@
   "name":"obj_floorgate",
   "overriddenProperties":[],
   "parent":{
-    "name":"Transport",
-    "path":"folders/Objects/Gameplay Elemnts/Transport.yy",
+    "name":"Hub",
+    "path":"folders/Objects/Gameplay Elemnts/Hub.yy",
   },
   "parentObjectId":{
     "name":"obj_door",

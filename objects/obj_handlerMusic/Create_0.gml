@@ -1,6 +1,5 @@
 drawingcaption = false
 
-global.songCurInf = {};
 pitchLrp = 1
 musicDetails = ds_map_create();
 music = 
@@ -19,9 +18,6 @@ monolith = FMODcreate_event("event:/Music/General/monolith");
 escapeInst = FMODcreate_event("event:/Music/General/escape");
 pillar = 0;
 voices = 1;
-savedMusicPosition = 0;
-musicPos = 0;
-currentMusic = "";
 pauseMusic = false;
 
 stop_music = function(externaltoo = true, _instant = false)
@@ -48,7 +44,6 @@ stop_music = function(externaltoo = true, _instant = false)
 	        regular: "",
 	        secret: ""
 	    };
-	    savedMusicPosition = 0;
 	    isSecret = false;
 	}
 };

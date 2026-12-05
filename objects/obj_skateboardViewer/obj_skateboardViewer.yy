@@ -10,7 +10,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Skateboard",
-    "path":"folders/Objects/Stage Elements/Misc/Transformations/Skateboard.yy",
+    "path":"folders/Objects/Stage Elements/Misc/Transfo/Skateboard.yy",
   },
   "parentObjectId":null,
   "persistent":true,

@@ -10,8 +10,8 @@
   "name":"obj_wintrigger",
   "overriddenProperties":[],
   "parent":{
-    "name":"Transport",
-    "path":"folders/Objects/Gameplay Elemnts/Transport.yy",
+    "name":"Unsorted",
+    "path":"folders/Objects/Stage Elements/Misc/Unsorted.yy",
   },
   "parentObjectId":null,
   "persistent":false,

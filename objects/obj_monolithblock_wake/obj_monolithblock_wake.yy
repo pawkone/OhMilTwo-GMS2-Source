@@ -10,8 +10,8 @@
   "name":"obj_monolithblock_wake",
   "overriddenProperties":[],
   "parent":{
-    "name":"Stage Elements",
-    "path":"folders/Objects/Stage Elements.yy",
+    "name":"Escape",
+    "path":"folders/Objects/Stage Elements/Misc/Escape.yy",
   },
   "parentObjectId":{
     "name":"obj_solid",

@@ -10,7 +10,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Projectiles",
-    "path":"folders/Objects/Stage Elements/Enemies/Projectiles.yy",
+    "path":"folders/Objects/Stage Elements/Misc/Enemies Extras/Projectiles.yy",
   },
   "parentObjectId":null,
   "persistent":false,

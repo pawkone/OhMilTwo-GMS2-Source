@@ -10,7 +10,7 @@
   "overriddenProperties":[],
   "parent":{
     "name":"Spawner",
-    "path":"folders/Objects/Stage Elements/Enemies/Spawner.yy",
+    "path":"folders/Objects/Stage Elements/Misc/Enemies Extras/Spawner.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -1,6 +1,9 @@
-global.rooms = [];
+global.shinfo_rooms = [];
 for (var i = 0; room_exists(i); i++)
-    global.rooms[i] = room_get_name(i);
+    global.shinfo_rooms[i] = room_get_name(i);
+global.shinfo_objects = [];
+for (var i = 0; object_exists(i); i++)
+    global.shinfo_objects[i] = object_get_name(i);
 
 function meta_explode()
 {
@@ -138,7 +141,7 @@ function meta_goto_room()
     return 
     {
         arguments: ["room", "door"],
-        suggestions: [global.rooms, ["A", "B", "C", "D", "E", "S"]],
+        suggestions: [global.shinfo_rooms, ["A", "B", "C", "D", "E", "S"]],
         description: "teleports player into specified room."
     };
 }
@@ -147,15 +150,55 @@ function sh_goto_room(arg0)
 {
     with (obj_player)
     {
-        targetRoom = asset_get_index(arg0[1]);
-        door = arg0[2];
-        hallway = false;
-        if scr_fadeout()
+		arg0[1] = asset_get_index(arg0[1])
+		if arg0[1]
 		{
-	        with (instance_nearest(0, 0, obj_fadeout))
-	            targetRoom = other.targetRoom;
+	        targetRoom = arg0[1]
+	        door = arg0[2]
+	        hallway = false
+	        if scr_fadeout()
+			{
+		        with (instance_nearest(0, 0, obj_fadeout))
+		            targetRoom = other.targetRoom;
+			}
 		}
+		else
+			return "Room doesn't exist"
     }
+}
+
+function meta_instance_create()
+{
+    return 
+    {
+        arguments: ["obj", "x", "y"],
+        suggestions: [global.shinfo_objects, mouseArgumentType.worldX, mouseArgumentType.worldY],
+        description: "spawns an object of your choice."
+    };
+}
+
+function sh_instance_create(arg0)
+{
+    arg0[1] = asset_get_index(arg0[1])
+    if arg0[1]
+	{
+		for (var i = 2; i <= 3; i++)
+		{
+			if is_undefined(arg0[i])
+				arg0[i] = 0
+			else if is_string(arg0[i])
+			{
+				arg0[i] = string_digits(arg0[i])
+				if string_length(arg0[i]) > 0 
+					arg0[i] = real(arg0[i])
+				else
+					arg0[i] = 0
+			}
+			else if !is_real(arg0[i])
+				arg0[i] = 0
+		}
+		instance_create(arg0[2], arg0[3], arg0[1])
+	}
 }
 
 function meta_toggle_collisions()

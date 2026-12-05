@@ -6,8 +6,8 @@
   "name":"obj_iceslippery",
   "overriddenProperties":[],
   "parent":{
-    "name":"Collision",
-    "path":"folders/Objects/Gameplay Elemnts/Collision.yy",
+    "name":"Unsorted",
+    "path":"folders/Objects/Stage Elements/Misc/Unsorted.yy",
   },
   "parentObjectId":{
     "name":"obj_solid",

@@ -17,7 +17,6 @@ with obj_handlerMusic
 	    regular: "",
 	    secret: ""
 	};
-	savedMusicPosition = 0;
 	isSecret = false;
 }
 obj_handlerPause.buffer = 1000
